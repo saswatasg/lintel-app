@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" font-family="-apple-system, Inter, Arial, sans-serif">
+<rect width="1000" height="600" fill="#131314"/>
+<rect x="560" y="80" width="360" height="440" rx="18" fill="#19191B" stroke="#2A2A2D" stroke-width="2"/>
+<circle cx="740" cy="120" r="12" fill="#EDEDED"/>
+<text x="770" y="127" fill="#EDEDED" font-size="22">camera</text>
+<rect x="650" y="150" width="180" height="46" rx="8" fill="none" stroke="#F9A06C" stroke-width="3"/>
+<text x="740" y="180" text-anchor="middle" fill="#F9A06C" font-size="22">script here</text>
+<rect x="650" y="400" width="180" height="46" rx="8" fill="none" stroke="#A1A1A6" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="740" y="430" text-anchor="middle" fill="#A1A1A6" font-size="22">not here</text>
+<circle cx="140" cy="140" r="34" fill="none" stroke="#EDEDED" stroke-width="3"/>
+<text x="140" y="212" text-anchor="middle" fill="#EDEDED" font-size="22">your eyes</text>
+<line x1="176" y1="132" x2="724" y2="120" stroke="#A1A1A6" stroke-width="2"/>
+<line x1="176" y1="140" x2="645" y2="172" stroke="#F9A06C" stroke-width="3"/>
+<line x1="170" y1="162" x2="645" y2="420" stroke="#A1A1A6" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="360" y="104" text-anchor="middle" fill="#A1A1A6" font-size="22">about 60 cm away</text>
+<text x="330" y="500" text-anchor="middle" fill="#EDEDED" font-size="24">Small angle reads as eye contact</text>
+</svg>
