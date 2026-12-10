@@ -156,7 +156,7 @@ Lintel is my app, available on the [Mac App Store](https://apps.apple.com/app/id
 
 Lintel's voice typing is built on that model: 14 Indian languages and English share one Apple model that follows the speaker between them, even mid-sentence. For Hindi you can also download an optional on-device Hinglish model, a 1.5 GB download. Hindi comes out in English letters. That suits WhatsApp and Slack, and it is the wrong choice for a Devanagari document.
 
-Recognition runs on your Mac for languages macOS has an on-device model for, and audio is never saved or sent. Hindi and Bengali need an Apple silicon Mac with macOS 27 or later. You hold a key, speak, and the text is copied for you to paste with ⌘V. Voice typing is part of the Pro plan ($5.99 a month, 7 days free), and the [privacy policy](/privacy.html) covers how Lintel handles audio.
+Recognition runs on your Mac for languages macOS has an on-device model for, and audio is never saved or sent. Hindi and Bengali need an Apple silicon Mac with macOS 27 or later. You hold a key, speak, and the text is copied for you to paste with ⌘V. Voice typing is free for 2,000 words a week and unlimited with Pro ($5.99 a month, 7 days free), and the [privacy policy](/privacy.html) covers how Lintel handles audio.
 
 :::cta link="https://apps.apple.com/app/id6838205282" button="Download on the Mac App Store"
 Lintel puts voice typing in English, Hindi and Bengali in your Mac's notch: hold a key, speak, press ⌘V.
@@ -175,7 +175,7 @@ Pick by where the text has to go, whether you mix languages, and whether audio m
 | Voice Type: Offline Dictation | Any Mac app | Not stated on the listing | Detects the spoken language; mixing not stated | On your Mac | 7 days free, then one purchase |
 | VoiceInk | Any app | Named for one local model | Not stated | On your Mac with local models | One-time licence |
 | Superwhisper | Any app | Not named on its homepage | Use Automatic when mixing | On your Mac with local models | Free plan; paid Pro |
-| Lintel | Copies text to paste with ⌘V | Yes, in English letters | Followed language switches in my test of Apple's developer engine | On your Mac, for languages with an on-device model | Pro plan, 7 days free |
+| Lintel | Copies text to paste with ⌘V | Yes, in English letters | Followed language switches in my test of Apple's developer engine | On your Mac, for languages with an on-device model | Free for 2,000 words a week; unlimited with Pro |
 
 Some quick rules:
 
