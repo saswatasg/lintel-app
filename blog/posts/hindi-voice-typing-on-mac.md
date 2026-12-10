@@ -4,7 +4,7 @@ slug: hindi-voice-typing-on-mac
 title: "Hindi voice typing on Mac: what macOS 27 supports"
 description: Set up Hindi voice typing on a Mac with Apple's macOS 27 steps, see what Hindi dictation lacks, test Hinglish in 30 seconds and compare apps.
 date: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-10
 pillar: voice
 targetKeyword: hindi voice typing on mac
 secondaryKeywords:
@@ -16,7 +16,7 @@ faq:
   - q: Does Mac dictation support Hindi?
     a: Mac dictation supports Hindi (India), according to Apple's macOS feature availability page. Add it in System Settings → Keyboard → Dictation by clicking Edit next to Languages. Then click the language next to the cursor, or press the Globe key, to pick Hindi before you speak.
   - q: Can I voice type in Bengali on a Mac?
-    a: Bengali voice typing on a Mac needs something other than built-in Dictation, which doesn't list Bengali. Google Docs voice typing lists Bengali (India) in the browser, and Soniox lists Bengali too. Lintel, coming soon to the Mac App Store, includes Bengali in its Pro plan.
+    a: Bengali voice typing on a Mac needs something other than built-in Dictation, which doesn't list Bengali. Google Docs voice typing lists Bengali (India) in the browser, and Soniox lists Bengali too. Lintel, on the Mac App Store, includes Bengali in its Pro plan.
   - q: Does Hindi dictation on a Mac work offline?
     a: Hindi dictation on a Mac should be treated as online. Apple's feature list doesn't include Hindi (India) for on-device dictation, and Apple's troubleshooting guide says you may need an internet connection. The Dictation section of your Keyboard settings shows whether dictation is processed on your Mac.
   - q: How do I switch between Hindi and English while dictating on a Mac?
@@ -27,12 +27,12 @@ faq:
     a: Apple's built-in Dictation is free and types Hindi (India) into any app. Voice In is free for up to 60 minutes of Hindi a day in Chrome and Edge. Soniox starts free with weekly credits, and Superwhisper's free plan includes its Whisper models.
   - q: Is Hindi voice typing on a Mac private?
     a: Privacy depends on the tool you pick. Apple's guide says your Keyboard settings show whether dictation is processed on your Mac. Voice Type, VoiceInk and Superwhisper say their local models run on your Mac. Soniox and Voice In both need an internet connection to work.
-status: draft
+status: published
 backlogId: hindi-voice-typing-mac
 factcheck:
-  date: 2026-12-03
-  links: 12
-  ok: 12
+  date: 2026-12-10
+  links: 13
+  ok: 13
   dead: 0
   deadLinks: []
   blockedOrPdf: []
@@ -60,6 +60,9 @@ review:
   round: 3
   verdict: publish
   note: Rounds 69 and 71 on 1 Dec (blocked on untested Hinglish claims); 87 on 3 Dec after a supervised rework Saswata asked for, using only tested facts (English Dictation works on Saswata's Mac, 3 Dec 2026) and documented ones. Reviewer honesty fixes applied after round 3.
+publishedUrl: https://lintel.saswatasg.com/blog/hindi-voice-typing-on-mac/
+publishedAt: 2026-12-03T07:04:04.774Z
+pr: https://github.com/saswatasg/lintel-app/pull/4
 ---
 
 Search for Hindi voice typing on Mac and you get general Mac dictation guides and app makers' own pages. The ones I read didn't check which Dictation features Apple gives Hindi in macOS 27, or explain how to check Hinglish, the mix of Hindi and English many people speak in one sentence.
@@ -145,7 +148,7 @@ These three can run speech models on your Mac with no internet connection once a
 
 ## Where does Lintel fit for Hinglish?
 
-Lintel is my app, coming soon to the Mac App Store, and its voice typing writes Hinglish in English letters on your Mac. I also tested the speech engine Apple gives app developers in macOS 27. That engine is not the Dictation feature in System Settings, so these notes don't tell you how Dictation behaves. On my Mac on 25 November 2026:
+Lintel is my app, available on the [Mac App Store](https://apps.apple.com/app/id6838205282), and its voice typing writes Hinglish in English letters on your Mac. I also tested the speech engine Apple gives app developers in macOS 27. That engine is not the Dictation feature in System Settings, so these notes don't tell you how Dictation behaves. On my Mac on 25 November 2026:
 
 - It offered 14 Indian languages, including Hindi, Bengali, Tamil and Telugu, plus a "Multiple languages (India)" model. One download of about 325 MB installed them all.
 - The combined model followed me between English, Hindi and Bengali in one stream, switching by itself.
@@ -155,8 +158,8 @@ Lintel's voice typing is built on that model: 14 Indian languages and English sh
 
 Recognition runs on your Mac for languages macOS has an on-device model for, and audio is never saved or sent. Hindi and Bengali need an Apple silicon Mac with macOS 27 or later. You hold a key, speak, and the text is copied for you to paste with ⌘V. Voice typing is part of the Pro plan ($5.99 a month, 7 days free), and the [privacy policy](/privacy.html) covers how Lintel handles audio.
 
-:::cta link="/" button="Get notified at launch"
-Lintel, coming soon to the Mac App Store, will put voice typing in English, Hindi and Bengali in your Mac's notch: hold a key, speak, press ⌘V.
+:::cta link="https://apps.apple.com/app/id6838205282" button="Download on the Mac App Store"
+Lintel puts voice typing in English, Hindi and Bengali in your Mac's notch: hold a key, speak, press ⌘V.
 :::
 
 ## Which Hindi voice typing option should you use?
@@ -172,7 +175,7 @@ Pick by where the text has to go, whether you mix languages, and whether audio m
 | Voice Type: Offline Dictation | Any Mac app | Not stated on the listing | Detects the spoken language; mixing not stated | On your Mac | 7 days free, then one purchase |
 | VoiceInk | Any app | Named for one local model | Not stated | On your Mac with local models | One-time licence |
 | Superwhisper | Any app | Not named on its homepage | Use Automatic when mixing | On your Mac with local models | Free plan; paid Pro |
-| Lintel (coming soon) | Copies text to paste with ⌘V | Yes, in English letters | Followed language switches in my test of Apple's developer engine | On your Mac, for languages with an on-device model | Pro plan, 7 days free |
+| Lintel | Copies text to paste with ⌘V | Yes, in English letters | Followed language switches in my test of Apple's developer engine | On your Mac, for languages with an on-device model | Pro plan, 7 days free |
 
 Some quick rules:
 
@@ -182,7 +185,7 @@ Some quick rules:
 | Dictate into a Google Doc, including Bengali, Marathi or Tamil | Google Docs voice typing |
 | Mix Hindi and English, and online is fine | Soniox, which claims mid-sentence switching |
 | Keep audio on your Mac today | Voice Type, VoiceInk or Superwhisper, after testing Hindi in the trial or free plan |
-| Hinglish in English letters, on your Mac | Lintel, when it launches |
+| Hinglish in English letters, on your Mac | Lintel |
 | Dictate Telugu or Punjabi | Not in macOS Dictation or Google Docs; Soniox lists both |
 
 ## Can you type Hindi on a Mac without voice?
@@ -197,4 +200,4 @@ Apple changes its language lists with each macOS release. The tables above refle
 
 I have tested macOS Dictation only in English. Hindi (India) and Hinglish in macOS Dictation are untested here, which is why the 30-second test is in this guide. Claims about Soniox, Voice In, Google Docs, Voice Type, VoiceInk and Superwhisper come from their own pages, not my tests.
 
-My notes on Apple's developer speech engine come from one Mac and one voice, and your accent and microphone will change the results. Lintel isn't on the Mac App Store yet; the [support page](/support.html) has more on how it works.
+My notes on Apple's developer speech engine come from one Mac and one voice, and your accent and microphone will change the results. The [support page](/support.html) has more on how Lintel works.

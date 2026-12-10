@@ -4,7 +4,7 @@ slug: clipboard-history-mac
 title: "Clipboard history Mac: Spotlight, Maccy or Lintel?"
 description: "Clipboard history Mac guide: see it with Spotlight in macOS 27, how long it keeps items, and when a free app like Maccy or Lintel suits you better."
 date: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-10
 pillar: mac-productivity
 targetKeyword: clipboard history mac
 secondaryKeywords:
@@ -18,14 +18,14 @@ faq:
   - q: Can I make Spotlight keep my clipboard for longer?
     a: MacRumors reported that macOS Tahoe 26.1 lets you choose 30 minutes, 8 hours or 7 days. Anything you need beyond that belongs in a clipboard manager that can pin items.
   - q: Is there a free clipboard manager for Mac?
-    a: Yes. Maccy is open source and free, and the Free plan of Lintel will include clipboard history once Lintel reaches the Mac App Store. Spotlight's Clipboard also costs nothing.
+    a: Yes. Maccy is open source and free, and Lintel's Free plan on the Mac App Store includes clipboard history. Spotlight's Clipboard also costs nothing.
   - q: Does Mac clipboard history save passwords?
     a: Apple warns that sensitive information may appear on the Clipboard in Spotlight. Maccy says it removes a password if your password manager removes it. Clear the history after copying anything secret.
   - q: How do I delete my clipboard history on a Mac?
     a: In Spotlight, open the Clipboard, click the button to the right of the search field and choose Clear History, as Apple's guide describes. Clipboard apps have their own clear or pause options.
   - q: Why can't I paste straight from my clipboard history?
     a: In Maccy, turn on Paste automatically in Preferences and add Maccy under Privacy & Security → Accessibility. Lintel's App Store edition copies the item and asks you to press Command-V yourself.
-status: draft
+status: published
 review:
   score: 87
   date: 2026-12-01
@@ -35,9 +35,9 @@ review:
   fixes: []
 backlogId: clipboard-history-mac
 factcheck:
-  date: 2026-12-01
-  links: 5
-  ok: 5
+  date: 2026-12-10
+  links: 6
+  ok: 6
   dead: 0
   deadLinks: []
   blockedOrPdf: []
@@ -46,6 +46,9 @@ factcheck:
   unresolvedFigures: []
   unverifiable: 0
   unverifiableFigures: []
+publishedUrl: https://lintel.saswatasg.com/blog/clipboard-history-mac/
+publishedAt: 2026-12-01T08:46:08.003Z
+pr: https://github.com/saswatasg/lintel-app/pull/2
 ---
 
 Search for "clipboard history mac" and you will find advice for apps and for Apple's own Spotlight. The free built-in option sits inside Spotlight. This guide shows that built-in route first, says honestly where it stops, and then helps you decide whether you need an app.
@@ -88,7 +91,7 @@ The right answer depends on how long you need things to stay and how sensitive y
 
 Pick the built-in route if you only need to recover something copied in the last few hours or days. Pick an app if you want pins, a faster shortcut or control over what gets recorded.
 
-| You need | Spotlight (macOS 27) | Maccy | Lintel (coming soon) |
+| You need | Spotlight (macOS 27) | Maccy | Lintel |
 |---|---|---|---|
 | Cost | Included in macOS | Free, open source | Free plan |
 | Open it | Command-Space, Command-4 | ⇧⌘C | ⌃⌥V |
@@ -105,7 +108,7 @@ Maccy's row comes from [maccy.app](https://maccy.app/) and its [GitHub README](h
 
 Lintel's clipboard keeps a history of text, links, code, images and files, and shows the app each item came from. It lives in the notch island and opens with ⌃⌥V.
 
-Lintel isn't on the Mac App Store yet. It is coming soon, and you can [sign up for the launch notice](/). The clipboard is part of the Free plan, which also includes the notch island, the launcher, music controls and AI usage limits. The paid plans on the [pricing section](/#pricing) add other features, not more clipboard.
+Lintel is on the [Mac App Store](https://apps.apple.com/app/id6838205282), and the clipboard is part of its Free plan, which also includes the notch island, the launcher, music controls and AI usage limits. The paid plans on the [pricing section](/#pricing) add other features, not more clipboard.
 
 What it does:
 
@@ -115,7 +118,7 @@ What it does:
 - Keeps between 20 and 200 items, which you set.
 - Copies the item you pick, then you press ⌘V. Pasting straight into apps isn't allowed in the App Store edition.
 
-Nothing leaves your Mac: Lintel has no accounts, no analytics and no servers of its own. The [privacy page](/privacy.html) says more. Where Lintel falls short: it needs macOS 14 Sonoma or later, it isn't downloadable today, and Maccy is open source under the MIT licence, so you can read its code.
+Nothing leaves your Mac: Lintel has no accounts, no analytics and no servers of its own. The [privacy page](/privacy.html) says more. Where Lintel falls short: it needs macOS 14 Sonoma or later, and Maccy is open source under the MIT licence, so you can read its code.
 
 ## How do you set up Maccy?
 
@@ -125,7 +128,7 @@ Maccy is the quickest free app to try. From its README: download the latest rele
 2. Type what you want to find.
 3. Press **Enter** to copy the item, or **Option-Enter** to copy and paste it.
 
-If a shortcut clashes with another app, the README's FAQ explains how to reassign it. For Lintel's own setup, once it launches, see the [support page](/support.html).
+If a shortcut clashes with another app, the README's FAQ explains how to reassign it. For Lintel's own setup, see the [support page](/support.html).
 
 ## How do you choose without regretting it?
 
@@ -140,4 +143,4 @@ If you answered no four times, you don't need an app.
 
 ## Limits of this advice
 
-I haven't tested every macOS release between 26 and 27 myself. The steps, the clear-history control and the Allow prompt come from Apple's macOS 27 page. The retention options come from MacRumors, not Apple. Maccy's behaviour comes from its own pages. Lintel's features come from its own documentation and aren't downloadable yet. Check Keyboard and Spotlight in System Settings on your Mac, since menus move between releases. For other questions, see the [Lintel FAQ](/#faq).
+I haven't tested every macOS release between 26 and 27 myself. The steps, the clear-history control and the Allow prompt come from Apple's macOS 27 page. The retention options come from MacRumors, not Apple. Maccy's behaviour comes from its own pages. Lintel's features come from its own documentation. Check Keyboard and Spotlight in System Settings on your Mac, since menus move between releases. For other questions, see the [Lintel FAQ](/#faq).
