@@ -3,7 +3,7 @@
 'use strict';
 
 // When Lintel is live on the Mac App Store, put its link here and every download button switches over.
-const STORE_URL = '';
+const STORE_URL = 'https://apps.apple.com/app/id6838205282';
 // Until then, "Notify me at launch" sends the email to this Kit form (the action URL from Kit's HTML embed).
 const KIT_ACTION = 'https://app.kit.com/forms/10245732/subscriptions';
 const PRE = !STORE_URL && !!KIT_ACTION;
@@ -55,6 +55,10 @@ $$('[data-cta]').forEach(a => {
     a.addEventListener('click', e => { e.preventDefault(); say('Lintel is in Apple’s review now and arrives on the Mac App Store soon.'); });
   }
 });
+// Max is sold on the website edition, not the App Store, so its button doesn't follow STORE_URL.
+$$('[data-soon]').forEach(a => a.addEventListener('click', e => {
+  e.preventDefault(); say('Max is coming soon, sold here on the Lintel website.');
+}));
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const DONE_KEY = 'lintel-notify';
 const okText = 'Almost there: check your inbox and confirm your email. We’ll write once, the day Lintel is on the Mac App Store.';
