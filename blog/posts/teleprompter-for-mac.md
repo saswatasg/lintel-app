@@ -4,7 +4,7 @@ slug: teleprompter-for-mac
 title: "Teleprompter for Mac: keep your eyes near the camera"
 description: "Teleprompter for Mac: where to put your script for eye contact, how fast to scroll, free and paid apps, and how to test what your call can see."
 date: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-10
 pillar: meetings
 targetKeyword: teleprompter for mac
 secondaryKeywords:
@@ -27,7 +27,7 @@ faq:
     a: Yes. Put the script just below the iPhone's lens, not under the MacBook camera, because eye contact depends on the lens that is recording you. Textream's Remote setting can show the script in a web browser on a second device that you place under the phone.
   - q: Will a teleprompter work on a Mac without a notch?
     a: Yes. Place the text strip just under the camera, wherever it sits, and measure from the lens. Lintel uses a small pill at the top of the screen on Macs without a notch, and Textream, Telepront and browser prompters can float a window anywhere you drag it.
-status: draft
+status: published
 review:
   score: 86
   date: 2026-12-03
@@ -45,9 +45,9 @@ review:
   note: "Rounds: 2 in the 3 Dec scheduled run (blocked at 79), then 83 and 86 in a supervised rework Saswata asked for. A two-device screen-share test on Saswata's Mac would lift originality; not yet done."
 backlogId: teleprompter-for-mac
 factcheck:
-  date: 2026-12-03
-  links: 15
-  ok: 15
+  date: 2026-12-10
+  links: 16
+  ok: 16
   dead: 0
   deadLinks: []
   blockedOrPdf: []
@@ -66,6 +66,9 @@ factcheck:
     - figure: $5.99
       url: https://lintel.saswatasg.com/#pricing
       seen: 'Pricing section: "Pro ... $5.99 /month Billed monthly" (read 3 Dec 2026); also facts.md plans table'
+publishedUrl: https://lintel.saswatasg.com/blog/teleprompter-for-mac/
+publishedAt: 2026-12-03T06:19:46.356Z
+pr: https://github.com/saswatasg/lintel-app/pull/3
 ---
 
 Any teleprompter for Mac works best as a narrow strip of text just under the camera, scrolling at your speaking pace. Pick an app from the table below, put it in the right spot, set the speed, then check from a second device what your call can see.
@@ -83,7 +86,7 @@ Use a free app first: Textream on macOS 15 or later, Telepront on macOS 14, or a
 | [NotchPrompter](https://apps.apple.com/us/app/notchprompter/id6760967658?mt=12) | $4.99 on the Mac App Store | macOS 14.6 or later | A simple prompter with voice activation and adjustable speed and size |
 | [Notchie on Setapp](https://setapp.com/apps/notchie) | Setapp membership from $14.99 a month | macOS 14.0 or later | Script in the notch with voice-driven scrolling |
 | [Teleprompt+ for Mac](https://apps.apple.com/us/app/teleprompt/id450486126?mt=12) | $49.99 | macOS 10.10 or later | Remote control from another Mac or iOS device |
-| Lintel (coming soon) | Pro plan, $5.99 a month | macOS 14 Sonoma or later | A prompter under the camera, alongside voice typing and meeting notes |
+| [Lintel](https://apps.apple.com/app/id6838205282) | Pro plan, $5.99 a month | macOS 14 Sonoma or later | A prompter under the camera, alongside voice typing and meeting notes |
 
 Telepront runs on an older macOS than Textream: it brings voice tracking to macOS 14, and its site says no audio leaves your Mac. Its page doesn't say whether the panel hides from screen sharing. Textream offers more placement and output options.
 
@@ -157,13 +160,13 @@ Find your number in one minute. Read 150 words of your own script aloud at call 
 
 ## What does Lintel's teleprompter do?
 
-Lintel's teleprompter sits under the camera in the MacBook notch. It is part of the Pro plan, and Lintel is coming soon to the Mac App Store, so you can't download it yet.
+Lintel's teleprompter sits under the camera in the MacBook notch. It is part of the Pro plan, and Lintel is on the Mac App Store.
 
 It keeps a script library that shows each script's word count and reading time at your speed, and its [privacy policy](/privacy.html) says scripts stay in Lintel's folder on your Mac. Speed runs from 60 to 260 words a minute, starting at 140. You choose the font size and 2 to 5 lines, and a 3-2-1 countdown and pause on hover are on by default.
 
 While it reads, Space pauses, ↑ and ↓ change the speed by 10 words a minute, ← and → jump back or forward, and Esc stops. ⌃⌥P starts or pauses it from anywhere. Follow voice keeps pace with your speech instead, using on-device speech recognition where macOS offers it for your language. The [support page](/support.html) covers the permissions it needs.
 
-A Hide from screen sharing setting is on by default. It asks macOS to keep the prompter window out of shares and recordings, which is a request, not a guarantee, so run the second-device test below. Pro costs $5.99 a month, with 7 days free on paid plans, and also includes voice typing and meeting notes. For a prompter alone, a free app costs less. [Compare the plans](/#pricing) or [sign up for the launch notice](/).
+A Hide from screen sharing setting is on by default. It asks macOS to keep the prompter window out of shares and recordings, which is a request, not a guarantee, so run the second-device test below. Pro costs $5.99 a month, with 7 days free on paid plans, and also includes voice typing and meeting notes. For a prompter alone, a free app costs less. [Compare the plans](/#pricing) or [get Lintel on the Mac App Store](https://apps.apple.com/app/id6838205282).
 
 ## Can people on Zoom, Meet or Teams see your teleprompter?
 
