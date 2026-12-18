@@ -109,7 +109,7 @@ Soniox's [app pricing page](https://soniox.com/soniox-app/pricing) lists a Free 
 
 Lintel is my app, available on the [Mac App Store](https://apps.apple.com/app/id6838205282). Its voice typing recognises speech on your Mac, never saves audio, and includes Bengali. Hold a key, speak, let go, and the text is copied for you to paste with ⌘V.
 
-On the US App Store listing on 17 December 2026, voice typing is in the Pro plan ($5.99 a month or $49.99 a year), and every plan starts with a 7-day trial. Prices change, so check the listing before you buy.
+Since Lintel 1.3, voice typing is free for 2,000 words a week and unlimited with Pro ($5.99 a month or $49.99 a year on the US App Store, with a 7-day free trial). Prices change, so check the listing before you buy.
 
 Lintel's Bengali has real limits:
 

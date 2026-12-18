@@ -140,8 +140,8 @@ A notch app turns the dead space around the camera into a panel you can open, on
 Most "best notch app" lists rank apps by animations and looks. Looks are what you notice on day one. Pick instead by the one thing you want to see or do without leaving your work, because that is what you will use every day:
 
 - Music and media: NotchNook, Boring Notch, Atoll and Lintel all show it.
-- Dropping files somewhere for a minute: a shelf (NotchNook, Boring Notch, Lintel Plus).
-- Calendar and joining calls: NotchNook and Lintel Plus. Boring Notch describes calendar integration but also lists it on its roadmap.
+- Dropping files somewhere for a minute: a shelf (NotchNook, Boring Notch, Lintel).
+- Calendar and joining calls: NotchNook and Lintel. Boring Notch describes calendar integration but also lists it on its roadmap.
 - AI coding agents: NotchNook approves Claude Code and Codex from the notch; Lintel shows your Claude and Codex limits and reset times.
 - Voice typing and meeting notes: Lintel Pro.
 
