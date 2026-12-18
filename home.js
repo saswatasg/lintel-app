@@ -125,11 +125,11 @@ addEventListener('keydown', e => { if (e.key === 'Escape') { setDD(false); setSh
 /* ---------- reveals, headings, numbers ---------- */
 function countUp(el) {
   const to = +el.dataset.count, from = +(el.dataset.from || 0), suf = el.dataset.suffix || '';
-  if (reduce) { el.textContent = to + suf; return; }
+  if (reduce) { el.textContent = to.toLocaleString('en-US') + suf; return; }
   const t0 = performance.now(), d = 1400;
   const step = t => {
     const p = Math.min(1, (t - t0) / d), e = 1 - Math.pow(1 - p, 3);
-    el.textContent = Math.round(from + (to - from) * e) + suf;
+    el.textContent = Math.round(from + (to - from) * e).toLocaleString('en-US') + suf;
     if (p < 1) requestAnimationFrame(step);
   };
   requestAnimationFrame(step);
