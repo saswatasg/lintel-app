@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" font-family="-apple-system, Inter, Arial, sans-serif">
+<rect width="1000" height="600" fill="#131314"/>
+<text x="60" y="80" fill="#EDEDED" font-size="34">Which Claude limit stopped you?</text>
+<rect x="60" y="120" width="420" height="240" rx="18" fill="#19191B" stroke="#2A2A2D"/>
+<text x="90" y="180" fill="#F9A06C" font-size="30">Five-hour limit</text>
+<text x="90" y="235" fill="#EDEDED" font-size="24">Starts with first message</text>
+<text x="90" y="285" fill="#A1A1A6" font-size="24">Resets five hours later</text>
+<rect x="520" y="120" width="420" height="240" rx="18" fill="#19191B" stroke="#2A2A2D"/>
+<text x="550" y="180" fill="#F9A06C" font-size="30">Weekly limit</text>
+<text x="550" y="235" fill="#EDEDED" font-size="24">Fixed day and time</text>
+<text x="550" y="285" fill="#A1A1A6" font-size="24">Set per account</text>
+<rect x="60" y="410" width="880" height="120" rx="18" fill="#19191B" stroke="#2A2A2D"/>
+<text x="90" y="460" fill="#F9A06C" font-size="28">Model limits: Opus, Sonnet, Fable</text>
+<text x="90" y="503" fill="#EDEDED" font-size="24">Only here can switching model help</text>
+</svg>
